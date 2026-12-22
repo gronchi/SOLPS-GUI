@@ -42,7 +42,7 @@ from PySide6.QtCore import (Slot, QModelIndex, Qt, QSettings, Signal,
                             QRegularExpression, QProcess)
 from PySide6.QtWidgets import (QApplication, QMainWindow, QMessageBox, QDialog,
                              QFileDialog, QLineEdit, QToolButton, QGridLayout,
-                             QDialogButtonBox)
+                             QDialogButtonBox, QLabel)
 from PySide6.QtNetwork import QUdpSocket
 from PySide6.QtNetwork import QHostAddress
 from PySide6.QtUiTools import loadUiType
